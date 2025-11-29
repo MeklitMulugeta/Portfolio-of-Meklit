@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio of meklit</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="main">
+        <div class="navbar">
+          <h1 class="logo-heading">Meklit</h1>
+          <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger"></span>
+          </button>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="home">
+        <div class="home-content">
+          <h2>Hello I'm</h2>
+          <h1>Meklit Mulugeta</h1>
+          <h2>
+            <span class="text-primary"> A Website Developer </span>
+          </h2>
+          <a href="#projects"><button class="button1">View My Work</button></a>
+        </div>
+        <div class="profile-image">
+          <img class="p-image" src="./images/profile.jpg" alt="" />
+        </div>
+      </section>
+      <section id="about">
+        <div class="about">
+          <h2>About Me <i class="fa-solid fa-arrow-right"></i></h2>
+  
+          <p class="p1">
+            I am Meklit Mulugeta. As a junior Website Developer, I possess an
+            impressive skills in HTML and CSS. I excel in designing and
+            maintaining responsive websites that offer a smooth user experience.
+            My goal is to craft visually appeling, user-friendly websites that
+            provide a seamless browsing experience.
+          </p>
+        </div>
+        <div class="cards">
+          <div class="card1">
+            <h3>Education</h3>
+            <p>
+              Web developing at  <br /> Andalus coding academy
+            </p>
+          </div>
+          <div class="card1">
+            <h3>Skill</h3>
+            <p>Web Development using <br> HTML and CSS</p>
+          </div>
+          <div class="card1">
+            <h3>Experience</h3>
+            <p>Static Page website design  <br /> and development</p>
+          </div>
+        </div>
+      </section>
+      <h2 class="projects">My Projects</h2>
+    <section id="projects">
+      <div class="card">
+        <img class="project-image" src="./images/hotel.jpg" alt="">
+        <p>
+       Static Page for Lucy Hotel
+        </p>
+      </div>
+      <div class="card">
+        <img class="project-image" src="./images/coffee.jpg" alt="">
+        <p>
+         Static Page for Cozy Coffee
+        </p>
+      </div>
+      <div class="card">
+        <img class="project-image" src="./images/shoes.jpg" alt="">
+        <p>
+         Static Page for shoes store
+        </p>
+      </div>
+    </section>
+
+<section id="skills">
+      <h2 class="Skill-heading1">My Skills</h2>
+      <h3 class="Skill-heading">Frontend Web development </h3>
+    <div class="cards">
+      <div class="card2">
+        <h3>HTML</h3>
+        <p>
+          I specialize in creating clean, semantic HTML5 markup that forms the foundation of accessible websites. My expertise includes structuring content with proper hierarchy, implementing modern web standards.
+        </p>
+      </div>
+      <div class="card2">
+        <h3>CSS</h3>
+        <p>
+      I transform HTML structures into visually stunning interfaces using advanced CSS techniques. My skills include responsive design, CSS Grid, Flexbox, animations. </p>
+      </div>
+    </div>
+    </section>
+     <section id="contact">
+      <div class="contact1">
+        <h2 class="contact-heading">Contact Me</h2>
+        <p>
+          <i id="i" class="fa-solid fa-phone-volume"></i>
+          meklitmulugeta551@gmail.com
+        </p>
+        <p>
+          <i id="i" class="fa-regular fa-envelope"></i>
+          +251972658665
+        </p>
+      </div>
+      <div class="contact2">
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="Name" name="Name"  placeholder="Enter Your Full Name"  required/><br /><br />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter Your Email" required /><br /><br />
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" cols="30" placeholder="Enter Your Message" required></textarea> <br />
+         <a href="send message.html"> <button class="button2" type="button">Send message</button></a>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <p>&copy;2024 Meklit Mulugeta. All rights reserved.</p>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/aacfa46e5f.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      // Mobile nav toggle
+      (function(){
+        const navToggle = document.querySelector('.nav-toggle');
+        const navUl = document.querySelector('.navbar ul');
+        if (!navToggle || !navUl) return;
+        navToggle.addEventListener('click', function () {
+          const expanded = this.getAttribute('aria-expanded') === 'true';
+          this.setAttribute('aria-expanded', String(!expanded));
+          navUl.classList.toggle('open');
+          this.classList.toggle('open');
+        });
+      })();
+    </script>
+    </main>
+  </body>
+</html>
